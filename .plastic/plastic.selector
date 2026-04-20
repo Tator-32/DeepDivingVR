@@ -1,0 +1,4 @@
+repository "DeepDiving@wechat_os_qy01_wtemonidv4l3ba3luudw@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
